@@ -8,60 +8,788 @@
   },
   "forecast": [
     {
-      "date": "2026-04-12",
+      "date": "2026-04-13",
       "hours": [
         {
-          "hour": 3,
-          "wind": { "dir": 11, "dirLabel": "N", "speed": 9, "unit": "kn" },
-          "swell": { "dir": 143, "dirLabel": "SE", "height": 1.7, "period": 11, "unit": "m" }
-        },
-        {
-          "hour": 5,
-          "wind": { "dir": 13, "dirLabel": "NNE", "speed": 7, "unit": "kn" },
-          "swell": { "dir": 142, "dirLabel": "SE", "height": 1.6, "period": 11, "unit": "m" }
-        },
-        {
-          "hour": 7,
-          "wind": { "dir": 7, "dirLabel": "N", "speed": 7, "unit": "kn" },
-          "swell": { "dir": 142, "dirLabel": "SE", "height": 1.6, "period": 11, "unit": "m" }
-        },
-        {
-          "hour": 9,
-          "wind": { "dir": 9, "dirLabel": "N", "speed": 6, "unit": "kn" },
-          "swell": { "dir": 141, "dirLabel": "SE", "height": 1.5, "period": 11, "unit": "m" }
-        },
-        {
-          "hour": 11,
-          "wind": { "dir": 41, "dirLabel": "NE", "speed": 7, "unit": "kn" },
-          "swell": { "dir": 141, "dirLabel": "SE", "height": 1.4, "period": 11, "unit": "m" }
-        },
-        {
-          "hour": 13,
-          "wind": { "dir": 37, "dirLabel": "NE", "speed": 9, "unit": "kn" },
-          "swell": { "dir": 142, "dirLabel": "SE", "height": 1.3, "period": 11, "unit": "m" }
-        },
-        {
-          "hour": 15,
-          "wind": { "dir": 31, "dirLabel": "NNE", "speed": 11, "unit": "kn" },
-          "swell": { "dir": 143, "dirLabel": "SE", "height": 1.3, "period": 11, "unit": "m" }
-        },
-        {
-          "hour": 17,
-          "wind": { "dir": 27, "dirLabel": "NNE", "speed": 10, "unit": "kn" },
-          "swell": { "dir": 143, "dirLabel": "SE", "height": 1.3, "period": 10, "unit": "m" }
+          "hour": 18,
+          "wind": {
+            "dir": 166,
+            "dirLabel": "SSE",
+            "speed": 14,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 162,
+            "dirLabel": "SSE",
+            "height": 0.2,
+            "period": 6,
+            "unit": "m"
+          }
         },
         {
           "hour": 19,
-          "wind": { "dir": 20, "dirLabel": "NNE", "speed": 8, "unit": "kn" },
-          "swell": { "dir": 143, "dirLabel": "SE", "height": 1.3, "period": 10, "unit": "m" }
+          "wind": {
+            "dir": 172,
+            "dirLabel": "S",
+            "speed": 16,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 173,
+            "dirLabel": "S",
+            "height": 0.2,
+            "period": 7,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 20,
+          "wind": {
+            "dir": 160,
+            "dirLabel": "SSE",
+            "speed": 18,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 162,
+            "dirLabel": "SSE",
+            "height": 0.3,
+            "period": 8,
+            "unit": "m"
+          }
         },
         {
           "hour": 21,
-          "wind": { "dir": 11, "dirLabel": "N", "speed": 8, "unit": "kn" },
-          "swell": { "dir": 144, "dirLabel": "SE", "height": 1.3, "period": 11, "unit": "m" }
+          "wind": {
+            "dir": 166,
+            "dirLabel": "SSE",
+            "speed": 21,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 166,
+            "dirLabel": "SSE",
+            "height": 0.4,
+            "period": 9,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 22,
+          "wind": {
+            "dir": 174,
+            "dirLabel": "S",
+            "speed": 23,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 173,
+            "dirLabel": "S",
+            "height": 0.5,
+            "period": 10,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 23,
+          "wind": {
+            "dir": 168,
+            "dirLabel": "SSE",
+            "speed": 26,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 168,
+            "dirLabel": "SSE",
+            "height": 0.5,
+            "period": 11,
+            "unit": "m"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-04-14",
+      "hours": [
+        {
+          "hour": 0,
+          "wind": {
+            "dir": 174,
+            "dirLabel": "S",
+            "speed": 28,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 174,
+            "dirLabel": "S",
+            "height": 0.6,
+            "period": 11,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 1,
+          "wind": {
+            "dir": 178,
+            "dirLabel": "S",
+            "speed": 31,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 178,
+            "dirLabel": "S",
+            "height": 0.7,
+            "period": 13,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 2,
+          "wind": {
+            "dir": 175,
+            "dirLabel": "S",
+            "speed": 33,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 175,
+            "dirLabel": "S",
+            "height": 0.8,
+            "period": 13,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 3,
+          "wind": {
+            "dir": 172,
+            "dirLabel": "S",
+            "speed": 33,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 172,
+            "dirLabel": "S",
+            "height": 0.8,
+            "period": 13,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 4,
+          "wind": {
+            "dir": 172,
+            "dirLabel": "S",
+            "speed": 32,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 173,
+            "dirLabel": "S",
+            "height": 0.8,
+            "period": 13,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 5,
+          "wind": {
+            "dir": 177,
+            "dirLabel": "S",
+            "speed": 28,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 177,
+            "dirLabel": "S",
+            "height": 0.6,
+            "period": 11,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 6,
+          "wind": {
+            "dir": 181,
+            "dirLabel": "S",
+            "speed": 24,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 181,
+            "dirLabel": "S",
+            "height": 0.4,
+            "period": 9,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 7,
+          "wind": {
+            "dir": 196,
+            "dirLabel": "SSW",
+            "speed": 24,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 195,
+            "dirLabel": "SSW",
+            "height": 0.4,
+            "period": 9,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 8,
+          "wind": {
+            "dir": 203,
+            "dirLabel": "SSW",
+            "speed": 27,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 204,
+            "dirLabel": "SSW",
+            "height": 0.5,
+            "period": 10,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 9,
+          "wind": {
+            "dir": 211,
+            "dirLabel": "SSW",
+            "speed": 22,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 214,
+            "dirLabel": "SW",
+            "height": 0.3,
+            "period": 8,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 10,
+          "wind": {
+            "dir": 242,
+            "dirLabel": "WSW",
+            "speed": 18,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 251,
+            "dirLabel": "WSW",
+            "height": 0.2,
+            "period": 6,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 11,
+          "wind": {
+            "dir": 252,
+            "dirLabel": "WSW",
+            "speed": 19,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 259,
+            "dirLabel": "W",
+            "height": 0.2,
+            "period": 7,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 12,
+          "wind": {
+            "dir": 252,
+            "dirLabel": "WSW",
+            "speed": 21,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 256,
+            "dirLabel": "WSW",
+            "height": 0.3,
+            "period": 8,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 13,
+          "wind": {
+            "dir": 252,
+            "dirLabel": "WSW",
+            "speed": 22,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 250,
+            "dirLabel": "WSW",
+            "height": 0.4,
+            "period": 9,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 14,
+          "wind": {
+            "dir": 245,
+            "dirLabel": "WSW",
+            "speed": 20,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 242,
+            "dirLabel": "WSW",
+            "height": 0.3,
+            "period": 8,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 15,
+          "wind": {
+            "dir": 236,
+            "dirLabel": "SW",
+            "speed": 18,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 235,
+            "dirLabel": "SW",
+            "height": 0.3,
+            "period": 8,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 16,
+          "wind": {
+            "dir": 212,
+            "dirLabel": "SSW",
+            "speed": 16,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 217,
+            "dirLabel": "SW",
+            "height": 0.2,
+            "period": 7,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 17,
+          "wind": {
+            "dir": 187,
+            "dirLabel": "S",
+            "speed": 15,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 194,
+            "dirLabel": "SSW",
+            "height": 0.2,
+            "period": 6,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 18,
+          "wind": {
+            "dir": 183,
+            "dirLabel": "S",
+            "speed": 15,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 186,
+            "dirLabel": "S",
+            "height": 0.2,
+            "period": 7,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 19,
+          "wind": {
+            "dir": 185,
+            "dirLabel": "S",
+            "speed": 18,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 187,
+            "dirLabel": "S",
+            "height": 0.3,
+            "period": 8,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 20,
+          "wind": {
+            "dir": 189,
+            "dirLabel": "S",
+            "speed": 20,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 190,
+            "dirLabel": "S",
+            "height": 0.3,
+            "period": 8,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 21,
+          "wind": {
+            "dir": 190,
+            "dirLabel": "S",
+            "speed": 20,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 191,
+            "dirLabel": "S",
+            "height": 0.3,
+            "period": 8,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 22,
+          "wind": {
+            "dir": 191,
+            "dirLabel": "S",
+            "speed": 19,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 191,
+            "dirLabel": "S",
+            "height": 0.3,
+            "period": 8,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 23,
+          "wind": {
+            "dir": 198,
+            "dirLabel": "SSW",
+            "speed": 19,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 198,
+            "dirLabel": "SSW",
+            "height": 0.3,
+            "period": 8,
+            "unit": "m"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-04-15",
+      "hours": [
+        {
+          "hour": 0,
+          "wind": {
+            "dir": 203,
+            "dirLabel": "SSW",
+            "speed": 21,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 202,
+            "dirLabel": "SSW",
+            "height": 0.4,
+            "period": 9,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 1,
+          "wind": {
+            "dir": 196,
+            "dirLabel": "SSW",
+            "speed": 22,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 194,
+            "dirLabel": "SSW",
+            "height": 0.4,
+            "period": 9,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 2,
+          "wind": {
+            "dir": 187,
+            "dirLabel": "S",
+            "speed": 23,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 185,
+            "dirLabel": "S",
+            "height": 0.5,
+            "period": 10,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 3,
+          "wind": {
+            "dir": 179,
+            "dirLabel": "S",
+            "speed": 25,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 179,
+            "dirLabel": "S",
+            "height": 0.5,
+            "period": 10,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 4,
+          "wind": {
+            "dir": 185,
+            "dirLabel": "S",
+            "speed": 28,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 186,
+            "dirLabel": "S",
+            "height": 0.6,
+            "period": 11,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 5,
+          "wind": {
+            "dir": 193,
+            "dirLabel": "SSW",
+            "speed": 30,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 192,
+            "dirLabel": "SSW",
+            "height": 0.7,
+            "period": 12,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 6,
+          "wind": {
+            "dir": 207,
+            "dirLabel": "SSW",
+            "speed": 33,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 206,
+            "dirLabel": "SSW",
+            "height": 0.8,
+            "period": 13,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 7,
+          "wind": {
+            "dir": 225,
+            "dirLabel": "SW",
+            "speed": 37,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 225,
+            "dirLabel": "SW",
+            "height": 1,
+            "period": 15,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 8,
+          "wind": {
+            "dir": 226,
+            "dirLabel": "SW",
+            "speed": 38,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 225,
+            "dirLabel": "SW",
+            "height": 1,
+            "period": 15,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 9,
+          "wind": {
+            "dir": 226,
+            "dirLabel": "SW",
+            "speed": 35,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 226,
+            "dirLabel": "SW",
+            "height": 0.9,
+            "period": 14,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 10,
+          "wind": {
+            "dir": 235,
+            "dirLabel": "SW",
+            "speed": 37,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 235,
+            "dirLabel": "SW",
+            "height": 1,
+            "period": 14,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 11,
+          "wind": {
+            "dir": 254,
+            "dirLabel": "WSW",
+            "speed": 34,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 255,
+            "dirLabel": "WSW",
+            "height": 0.9,
+            "period": 14,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 12,
+          "wind": {
+            "dir": 264,
+            "dirLabel": "W",
+            "speed": 32,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 262,
+            "dirLabel": "W",
+            "height": 0.8,
+            "period": 13,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 13,
+          "wind": {
+            "dir": 263,
+            "dirLabel": "W",
+            "speed": 31,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 260,
+            "dirLabel": "W",
+            "height": 0.7,
+            "period": 12,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 14,
+          "wind": {
+            "dir": 254,
+            "dirLabel": "WSW",
+            "speed": 27,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 254,
+            "dirLabel": "WSW",
+            "height": 0.6,
+            "period": 11,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 15,
+          "wind": {
+            "dir": 246,
+            "dirLabel": "WSW",
+            "speed": 26,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 246,
+            "dirLabel": "WSW",
+            "height": 0.6,
+            "period": 11,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 16,
+          "wind": {
+            "dir": 235,
+            "dirLabel": "SW",
+            "speed": 25,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 237,
+            "dirLabel": "WSW",
+            "height": 0.6,
+            "period": 11,
+            "unit": "m"
+          }
+        },
+        {
+          "hour": 17,
+          "wind": {
+            "dir": 224,
+            "dirLabel": "SW",
+            "speed": 24,
+            "unit": "kn"
+          },
+          "swell": {
+            "dir": 227,
+            "dirLabel": "SW",
+            "height": 0.5,
+            "period": 10,
+            "unit": "m"
+          }
         }
       ]
     }
   ],
-  "generated": "2026-04-11T21:00:00Z"
+  "generated": "2026-04-13T20:22:00.600Z"
 }
