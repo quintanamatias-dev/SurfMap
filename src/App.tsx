@@ -1,0 +1,6 @@
+import 'leaflet/dist/leaflet.css'
+import { AppShell } from './components/layout/AppShell'
+
+export default function App() {
+  return <AppShell />
+}

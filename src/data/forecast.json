@@ -1,0 +1,67 @@
+{
+  "spot": {
+    "name": "Praia do Rosa",
+    "lat": -28.1294,
+    "lon": -48.6417,
+    "beachOrientation": 80,
+    "facing": "E"
+  },
+  "forecast": [
+    {
+      "date": "2026-04-12",
+      "hours": [
+        {
+          "hour": 3,
+          "wind": { "dir": 11, "dirLabel": "N", "speed": 9, "unit": "kn" },
+          "swell": { "dir": 143, "dirLabel": "SE", "height": 1.7, "period": 11, "unit": "m" }
+        },
+        {
+          "hour": 5,
+          "wind": { "dir": 13, "dirLabel": "NNE", "speed": 7, "unit": "kn" },
+          "swell": { "dir": 142, "dirLabel": "SE", "height": 1.6, "period": 11, "unit": "m" }
+        },
+        {
+          "hour": 7,
+          "wind": { "dir": 7, "dirLabel": "N", "speed": 7, "unit": "kn" },
+          "swell": { "dir": 142, "dirLabel": "SE", "height": 1.6, "period": 11, "unit": "m" }
+        },
+        {
+          "hour": 9,
+          "wind": { "dir": 9, "dirLabel": "N", "speed": 6, "unit": "kn" },
+          "swell": { "dir": 141, "dirLabel": "SE", "height": 1.5, "period": 11, "unit": "m" }
+        },
+        {
+          "hour": 11,
+          "wind": { "dir": 41, "dirLabel": "NE", "speed": 7, "unit": "kn" },
+          "swell": { "dir": 141, "dirLabel": "SE", "height": 1.4, "period": 11, "unit": "m" }
+        },
+        {
+          "hour": 13,
+          "wind": { "dir": 37, "dirLabel": "NE", "speed": 9, "unit": "kn" },
+          "swell": { "dir": 142, "dirLabel": "SE", "height": 1.3, "period": 11, "unit": "m" }
+        },
+        {
+          "hour": 15,
+          "wind": { "dir": 31, "dirLabel": "NNE", "speed": 11, "unit": "kn" },
+          "swell": { "dir": 143, "dirLabel": "SE", "height": 1.3, "period": 11, "unit": "m" }
+        },
+        {
+          "hour": 17,
+          "wind": { "dir": 27, "dirLabel": "NNE", "speed": 10, "unit": "kn" },
+          "swell": { "dir": 143, "dirLabel": "SE", "height": 1.3, "period": 10, "unit": "m" }
+        },
+        {
+          "hour": 19,
+          "wind": { "dir": 20, "dirLabel": "NNE", "speed": 8, "unit": "kn" },
+          "swell": { "dir": 143, "dirLabel": "SE", "height": 1.3, "period": 10, "unit": "m" }
+        },
+        {
+          "hour": 21,
+          "wind": { "dir": 11, "dirLabel": "N", "speed": 8, "unit": "kn" },
+          "swell": { "dir": 144, "dirLabel": "SE", "height": 1.3, "period": 11, "unit": "m" }
+        }
+      ]
+    }
+  ],
+  "generated": "2026-04-11T21:00:00Z"
+}
