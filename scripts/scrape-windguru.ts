@@ -1,9 +1,14 @@
 /**
  * SURFmap — WindGuru scraper (DOM-click strategy)
  *
- * Navigates to the WindGuru page for Praia do Rosa, clicks the first cell of
+ * Navigates to the WindGuru page for the given spot, clicks the first cell of
  * the wind-direction row to trigger degree-number population, then reads the
  * actual numeric values directly from the DOM table.
+ *
+ * Usage:
+ *   npx tsx scripts/scrape-windguru.ts [spotId]
+ *   npx tsx scripts/scrape-windguru.ts              # defaults to praia-do-rosa
+ *   npx tsx scripts/scrape-windguru.ts el-emir      # scrapes El Emir
  *
  * Rows extracted:
  *   tabid_0_0_SMER   → WINDDIR (degrees)
@@ -22,20 +27,24 @@ import path from 'path'
 import { fileURLToPath } from 'url'
 import type { SpotForecast, ForecastHour } from '../src/types/forecast.ts'
 import { degreesToCardinal } from '../src/utils/compass.ts'
+import { SPOTS, DEFAULT_SPOT_ID } from '../src/data/spots.ts'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 
-const SPOT_URL = 'https://www.windguru.cz/168386'
+// ─── Spot selection from CLI arg ─────────────────────────────────────────────
+
+const spotId = process.argv[2] || DEFAULT_SPOT_ID
+const spot = SPOTS.find(s => s.id === spotId)
+
+if (!spot) {
+  console.error(`❌ Unknown spot ID: "${spotId}"`)
+  console.error(`   Valid spots: ${SPOTS.map(s => s.id).join(', ')}`)
+  process.exit(1)
+}
+
+const SPOT_URL = `https://www.windguru.cz/${spot.windguruId}`
 const OUTPUT_PATH = path.join(__dirname, '../src/data/forecast.json')
 const HOURS_AHEAD = 48
-
-const SPOT_META = {
-  name: 'Praia do Rosa',
-  lat: -28.1294,
-  lon: -48.6417,
-  beachOrientation: 80,
-  facing: 'E',
-} as const
 
 // ─── Row extraction ───────────────────────────────────────────────────────────
 
@@ -104,8 +113,9 @@ function buildForecast(rows: RowMaps): SpotForecast {
     const height = rows.waveHeight.get(unix) ?? 0.5
     const period = rows.wavePeriod.get(unix) ?? 8
 
-    // UTC-3 fixed offset for Brazil South (no DST since 2019)
-    const localMs = ms - 3 * 60 * 60 * 1000
+    // Apply the spot's UTC offset for local time conversion
+    const offsetMs = spot!.utcOffset * 60 * 60 * 1000
+    const localMs = ms + offsetMs
     const d = new Date(localMs)
     const date = d.toISOString().slice(0, 10)
     const hour = d.getUTCHours()
@@ -137,7 +147,13 @@ function buildForecast(rows: RowMaps): SpotForecast {
   const forecastDays = Array.from(byDate.entries()).map(([date, hours]) => ({ date, hours }))
 
   return {
-    spot: { ...SPOT_META },
+    spot: {
+      name: spot!.name,
+      lat: spot!.lat,
+      lon: spot!.lon,
+      beachOrientation: spot!.beachOrientation,
+      facing: spot!.facing,
+    },
     forecast: forecastDays,
     generated: new Date().toISOString(),
   }
@@ -171,7 +187,8 @@ async function waitForRowData(page: Page, rowId: string, ms = 10_000): Promise<v
 
 async function scrape(): Promise<void> {
   console.log(`🏄 SURFmap scraper — WindGuru DOM-click strategy`)
-  console.log(`🌊 Spot: Praia do Rosa — ${SPOT_URL}`)
+  console.log(`🌊 Spot: ${spot!.name} (${spot!.id}) — WindGuru ${spot!.windguruId}`)
+  console.log(`   URL: ${SPOT_URL}`)
 
   const browser = await chromium.launch({ headless: true })
 
@@ -257,7 +274,7 @@ async function scrape(): Promise<void> {
 
     const days = forecast.forecast.length
     const hours = forecast.forecast.reduce((sum, d) => sum + d.hours.length, 0)
-    console.log(`📊 Transformed: ${days} days, ${hours} hours (next ${HOURS_AHEAD}h, UTC-3)`)
+    console.log(`📊 Transformed: ${days} days, ${hours} hours (next ${HOURS_AHEAD}h, UTC${spot!.utcOffset})`)
 
     if (hours === 0) {
       throw new Error('Forecast has 0 hours — possible timestamp mismatch or all data out of window')

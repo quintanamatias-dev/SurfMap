@@ -2,14 +2,13 @@ import { Marker } from 'react-leaflet'
 import { createArrowIcon } from './ArrowIcon'
 import type { ForecastHour } from '../../types/forecast'
 
-// Fixed offshore position for the swell arrow (slightly south of wind arrow)
-const SWELL_POSITION: [number, number] = [-28.132, -48.633]
-
 // Orange/coral — ocean swell colour token
 const SWELL_COLOR = '#F97316'
 
 interface Props {
   forecastHour: ForecastHour
+  /** Lat/lon position for the swell arrow marker */
+  position: [number, number]
 }
 
 /**
@@ -21,7 +20,7 @@ interface Props {
  * Key remounting pattern: same DivIcon remount trick as WindArrow.
  * See WindArrow.tsx for the full explanation.
  */
-export function SwellArrow({ forecastHour }: Props) {
+export function SwellArrow({ forecastHour, position }: Props) {
   const { swell } = forecastHour
   const icon = createArrowIcon(
     swell.dir,
@@ -32,7 +31,7 @@ export function SwellArrow({ forecastHour }: Props) {
 
   return (
     <Marker
-      position={SWELL_POSITION}
+      position={position}
       icon={icon}
       interactive={false}
     />
