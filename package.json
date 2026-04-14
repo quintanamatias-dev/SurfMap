@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "tsc && vite build",
     "preview": "vite preview",
-    "scrape": "npx tsx scripts/scrape-windguru.ts"
+    "scrape": "tsx scripts/scrape-windguru.ts"
   },
   "dependencies": {
     "react": "^18.3.1",
