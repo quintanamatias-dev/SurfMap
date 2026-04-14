@@ -6,35 +6,16 @@ export interface ArrowPositions {
 }
 
 /**
- * Computes offshore arrow positions for a given spot.
- *
- * Places wind and swell arrows in the ocean, away from the beach,
- * using the spot's beachOrientation to determine the offshore direction.
- *
- * For Praia do Rosa (E-facing, 80°): arrows land east of beach in the ocean. ✓
- * For El Emir (SE-facing, 135°): arrows land southeast of beach in the ocean. ✓
+ * Returns the arrow positions for a spot.
+ * Positions are defined manually per-spot in the SpotConfig to guarantee
+ * they land in the water in front of the correct beach.
  */
 export function getArrowPositions(spot: SpotConfig): ArrowPositions {
-  const RAD = Math.PI / 180
-  const WIND_DIST = 0.010   // degrees (~1.1 km)
-  const SWELL_DIST = 0.016  // degrees (~1.8 km)
-
-  // "Into the ocean" = the direction the beach faces
-  const facingRad = spot.beachOrientation * RAD
-
-  const windLat = spot.lat + Math.cos(facingRad) * WIND_DIST
-  const windLon = spot.lon + Math.sin(facingRad) * WIND_DIST
-
-  const swellLat = spot.lat + Math.cos(facingRad) * SWELL_DIST
-  const swellLon = spot.lon + Math.sin(facingRad) * SWELL_DIST
-
   return {
-    wind: [windLat, windLon],
-    swell: [swellLat, swellLon],
+    wind: spot.arrows.wind,
+    swell: spot.arrows.swell,
   }
 }
 
-/**
- * Alias for getArrowPositions — used in AppShell and design docs.
- */
+/** Alias for getArrowPositions */
 export const computeArrowPositions = getArrowPositions
