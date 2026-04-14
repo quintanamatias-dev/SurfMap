@@ -24,6 +24,7 @@ function MapController({ center, zoom }: { center: [number, number]; zoom: numbe
   return null
 }
 
+
 interface Props {
   currentHour: ForecastHour
   /** Map center [lat, lon] derived from the selected spot */
@@ -42,6 +43,7 @@ interface Props {
  *  - Wind arrow marker at the offshore break (blue)
  *  - Swell arrow marker at the offshore break (orange)
  *  - MapController for animated spot-switching via flyTo
+ *  - ClickCoords debug helper (TEMPORARY — for calibration)
  *
  * Accepts `currentHour` from AppShell and passes it down to both markers.
  * The map itself has no internal state — all reactive data flows from the parent.

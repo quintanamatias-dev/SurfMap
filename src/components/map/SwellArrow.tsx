@@ -1,9 +1,6 @@
 import { Marker } from 'react-leaflet'
-import { createArrowIcon } from './ArrowIcon'
+import { createSwellIcon } from './ArrowIcon'
 import type { ForecastHour } from '../../types/forecast'
-
-// Orange/coral — ocean swell colour token
-const SWELL_COLOR = '#F97316'
 
 interface Props {
   forecastHour: ForecastHour
@@ -14,7 +11,10 @@ interface Props {
 /**
  * Renders a swell arrow Leaflet marker.
  *
- * Speed label shows wave height + unit (e.g. "1.7m") so the two arrows are
+ * Uses the redesigned three-arrow wave train icon (leader full, middle 0.6, tail 0.3).
+ * Color token: #F97316 (orange-500).
+ *
+ * Height label shows wave height + unit (e.g. "1.7m") so the two arrows are
  * visually distinct — wind shows knots, swell shows metres.
  *
  * Key remounting pattern: same DivIcon remount trick as WindArrow.
@@ -22,12 +22,7 @@ interface Props {
  */
 export function SwellArrow({ forecastHour, position }: Props) {
   const { swell } = forecastHour
-  const icon = createArrowIcon(
-    swell.dir,
-    swell.dirLabel,
-    `${swell.height}m`,
-    SWELL_COLOR,
-  )
+  const icon = createSwellIcon(swell.dir, swell.dirLabel, `${swell.height}m`)
 
   return (
     <Marker

@@ -59,34 +59,34 @@ export const SPOTS: SpotConfig[] = [
     id: 'la-olla-los-dedos',
     name: 'La Olla / Los Dedos',
     windguruId: 37685,
-    // La Olla: playa en forma de U, Los Dedos (escultura de la mano) en el extremo sur
-    lat: -34.9579,
-    lon: -54.9373,
-    zoom: 15,
+    // La Olla: playa en forma de U (La Olla al norte, Los Dedos al sur). Mira al NE.
+    lat: -34.9594,
+    lon: -54.9319,
+    zoom: 14,
     beachOrientation: 70,
     facing: 'NE',
     utcOffset: -3,
-    // Flechas en el agua al NE de la playa, lado Atlántico
+    // Flechas confirmadas por click en el mapa
     arrows: {
-      wind:  [-34.9545, -54.9285],
-      swell: [-34.9530, -54.9265],
+      wind:  [-34.9594, -54.9319],
+      swell: [-34.9580, -54.9300],
     },
   },
   {
     id: 'la-plage',
     name: 'La Plage',
     windguruId: 405896,
-    // La Plage: playa en parada 12 de La Brava (lado Atlántico de la península), mira al E
-    lat: -34.9380,
-    lon: -54.9150,
-    zoom: 15,
+    // La Plage: frente al Hotel San Rafael, La Brava
+    lat: -34.9446,
+    lon: -54.9127,
+    zoom: 14,
     beachOrientation: 90,
     facing: 'E',
     utcOffset: -3,
-    // Flechas en el agua al este de la playa
+    // Flechas confirmadas por click en el mapa
     arrows: {
-      wind:  [-34.9380, -54.9080],
-      swell: [-34.9390, -54.9060],
+      wind:  [-34.9446, -54.9127],
+      swell: [-34.9455, -54.9110],
     },
   },
 ]
